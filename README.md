@@ -22,6 +22,10 @@
 ---
 
 ## 🔥 News
+* `2026.12` 🎉 Invited talk at Bytedance, Seed on “How Do Decoder-Only LLMs Perceive Users?” ([arxiv](https://arxiv.org/abs/2602.10622)).
+
+* `2026.05` 🎉 Our [*Query-as-Anchor*](https://arxiv.org/abs/2602.14492) paper has been accepted to **KDD 2026**! 
+
 *  `2026.02` 🎉 Our [GGSM](https://arxiv.org/abs/2602.10622) work was highlighted in a report (FA0042) produced by the [FARS](https://analemma.ai/fars) automated research system. A great honor to see our work being followed by research AGI 🤗 — truly witnessing history.
 - <details>
   <summary><strong>🖼️ Click to view "Our GG-SM work was followed by research AGI, Amazing! " introducted by <a href="https://mp.weixin.qq.com/s/gT6sN0a0Wir1Yh1JHlieOQ">机器之心</strong></summary>
@@ -50,10 +54,11 @@ If you find our work useful for your research, please kindly cite our paper as f
   year={2026}
 }
 
-@article{yuan2026query,
-  title={Query as Anchor: Scenario-Adaptive User Representation via Large Language Model},
+@inproceedings{yuan2026query,
+  title={Query as anchor: Scenario-adaptive user representation via large language model},
   author={Yuan, Jiahao and Xu, Yike and Wen, Jinyong and Wang, Baokun and Gao, Ziyi and Lin, Xiaotong and Liu, Yun and Fu, Xing and Cheng, Yu and Liu, Yongchao and others},
-  journal={arXiv preprint arXiv:2602.14492},
+  booktitle={Proceedings of the 32nd ACM SIGKDD Conference on Knowledge Discovery and Data Mining V. 2},
+  pages={8443--8454},
   year={2026}
 }
 ```
